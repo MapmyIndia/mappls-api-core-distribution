@@ -18,13 +18,25 @@ Mappls's Keys can be get from [here](http://about.mappls.com/api/signup) which i
 This library is available through `CocoaPods`. To install, simply add the following line to your `podfile`:
 
 ```ruby
-pod 'MapplsAPICore', '1.0.16'
+pod 'MapplsAPICore', '1.0.18'
 ```
+
+### Swift Package Manager
+
+1. In Xcode, go to **File > Add Package Dependencies...**
+2. Enter the repository URL:
+
+```
+https://github.com/MapmyIndia/mappls-api-core-distribution.git
+```
+
+3. Select the version rule (e.g. **Up to Next Major**) and click **Add Package**.
 
 ## [Version History](#Version-History)
 
 | Version | Dated | Description |
 | :---- | :---- | :---- |
+| `1.0.18 `| 23 Jul 2026 | - Improvements and Bug Fixes.|
 | `1.0.16 `| 02 Feb 2025 | - Improvements and Bug Fixes.|
 | `1.0.15 `| 17 Dec 2024 | - Improvements.|
 | `1.0.14 `| 13 Nov 2024 | - Added provision to set language in account manager to speak and visualize routing instructions.|
