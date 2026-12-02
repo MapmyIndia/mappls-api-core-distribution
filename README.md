@@ -18,7 +18,7 @@ Mappls's Keys can be get from [here](http://about.mappls.com/api/signup) which i
 This library is available through `CocoaPods`. To install, simply add the following line to your `podfile`:
 
 ```ruby
-pod 'MapplsAPICore', '1.1.0'
+pod 'MapplsAPICore', '1.1.1'
 ```
 
 > For on-premise deployments, use the [`MapplsAPICoreOnPremise`](MapplsAPICoreOnPremise.md) pod instead.
@@ -39,6 +39,7 @@ https://github.com/MapmyIndia/mappls-api-core-distribution.git
 | Version | Dated | Description |
 | :---- | :---- | :---- |
 | `1.1.0` | 25 Nov 2026 | - Fixed a crash and lost callbacks when several API requests run at the same time., - Fixed a duplicate completion when the cached SDK URL configuration has expired.|
+| `1.1.1 `| 26 Nov 2026 | - Improvements.|
 | `1.0.19 `| 16 Oct 2026 | - Improvements and Bug Fixes.|
 | `1.0.18 `| 23 Jul 2026 | - Improvements and Bug Fixes.|
 | `1.0.17 `| 17 Jul 2026 | - Improvements and Bug Fixes.|
